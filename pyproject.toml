@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simple_ml"
+version = "0.1.0"
+description = "Egitim amacli basit bir makine ogrenmesi kutuphanesi"
+readme = "README.md"
+authors = [
+    { name = "Gokay Mizrak" }
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+]
+dependencies = [
+    "numpy>=1.20.0"
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
